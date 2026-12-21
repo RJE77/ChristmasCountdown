@@ -14,7 +14,15 @@
     <p>Have you finished your Christmas shopping yet?</p>
 
     <div id="countdown"></div>
-    <p id="message"></p>
+    <p id="message"></p><h2>🚨 Christmas Panic Level 🚨</h2>
+
+<progress id="panicMeter" max="100" value="25"></progress>
+
+<p id="panicPercent">25% PANIC</p>
+
+<button id="musicButton" onclick="toggleMusic()">
+    🔊 Play Panic Music
+</button>
 
     <button onclick="showShopping()">
         🚨 Emergency Christmas Shopping
@@ -37,3 +45,4 @@
     <script src="countdown.js"></script>
 </body>
 </html>
+
